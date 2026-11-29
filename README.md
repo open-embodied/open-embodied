@@ -12,8 +12,6 @@ if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com
 
 # Open Embodied  Hardware
 
-Biuld your own Embodied Hardware  [Biuld your own Embodied Hardware](https://aie.gitcc.com/embodied/embodied-robots.html)
-
 
 Biuld your own hand Hardware  [Biuld your own hand Hardware](https://github.com/open-embodied/deephand)
 
@@ -255,3 +253,9 @@ supported by DeepOpen  www.deepopen.com
 
 study roadmap:  https://github.com/deepopen-com/deepopen-talks-awesome
 [study readmap](https://github.com/deepopen-com/deepopen-talks-awesome)
+
+
+# 中文 图书
+
+书籍，如何自己建一个具身机器人  Biuld your own Embodied Hardware  [Biuld your own Embodied Hardware](https://aie.gitcc.com/embodied/embodied-robots.html)
+
