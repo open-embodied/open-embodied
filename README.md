@@ -25,15 +25,7 @@ Build your own ARM  [Build your own ARM](https://github.com/open-embodied/deepar
 
 # Project Grand Plan
 
-Unifying Robot Interfaces for the Era of Embodied Intelligence
-
-# Development Studio
-
-https://www.gitcc.com/dpqq-ros-agent/deep-ros-agent
-
-# VLLM
-
-https://www.deepopen.com
+Unifying Robot Interfaces for the Era of Embodied Intelligence 
 
 # Datasets
 
