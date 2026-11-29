@@ -17,6 +17,9 @@ Biuld your own hand Hardware  [Biuld your own hand Hardware](https://github.com/
 
 Build your own ARM  [Build your own ARM](https://github.com/open-embodied/deeparm)
 
+Demo： Build, Train, and Monetize Your First AI Robot Arm
+[Build, Train, and Monetize Your First AI Robot Arm](https://aie.gitcc.com/embodied/DeepARM101_Book-en.html)
+
 # SIM2WORLD  sim world DeepHunch
 
 [DeepHunch](https://github.com/open-embodied/deephunch)
