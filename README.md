@@ -8,6 +8,7 @@ embodied by
 
 Harvard University, Stanford University, Peking University, BUPT and more  by DeepOpen
 
+if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com 
 
 # Open Embodied  Hardware
 
