@@ -17,6 +17,7 @@ Biuld your own Embodied Hardware  [Biuld your own Embodied Hardware](https://aie
 
 Biuld your own hand Hardware  [Biuld your own hand Hardware](https://github.com/open-embodied/deephand)
 
+Build your own ARM  [Build your own ARM](https://github.com/open-embodied/deeparm)
 
 # SIM2WORLD  sim world DeepHunch
 
