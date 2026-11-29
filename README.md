@@ -262,3 +262,8 @@ study roadmap:  https://github.com/deepopen-com/deepopen-talks-awesome
 
 书籍，如何自己建一个具身机器人  Biuld your own Embodied Hardware  [Biuld your own Embodied Hardware](https://aie.gitcc.com/embodied/embodied-robots.html)
 
+
+# 全球机器人采购信息
+
+
+2026-11月  [全球机器人采购信息](https://aie.gitcc.com/projects/robots_2026-11-29.html)
