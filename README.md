@@ -43,7 +43,9 @@ Opensource Embodied Datasets [Opensource Embodied Datasets](https://robot-ai.git
 
 [Benchmark](https://aie.gitcc.com/aic/talk/embodied-benchmark-book.html)
 
+# Training Platform
 
+Training your own robot [Training Platform](https://ego.gitcc.com/)
 
 # Book
 
