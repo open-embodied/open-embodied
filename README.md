@@ -267,3 +267,5 @@ study roadmap:  https://github.com/deepopen-com/deepopen-talks-awesome
 
 
 2026-11月  [全球机器人采购信息](https://aie.gitcc.com/projects/robots_2026-11-29.html)
+
+2026-12月 [全球机器人采购信息](https://aie.gitcc.com/worldrobot/world-robot202612.html)
