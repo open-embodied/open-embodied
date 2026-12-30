@@ -193,7 +193,7 @@ def test_get_entity_by_name():
 
 
 @pytest.mark.required
-def test_get_entity_by_uid():
+def test_get_entity_by_uid(monkeypatch):
     scene = gs.Scene()
 
     box = scene.add_entity(
@@ -208,6 +208,20 @@ def test_get_entity_by_uid():
     # Non-existent UID raises error
     with pytest.raises(Exception, match="not found"):
         scene.get_entity(uid=gs.UID().short())
+
+    # A generated UID sharing the short prefix of an existing entity is
+    # regenerated, so short UIDs stay unique and lookup keeps resolving.
+    colliding = type("CollidingUUID", (), {"hex": box.uid.short() + "0" * 25})()
+    fresh = (type("FreshUUID", (), {"hex": f"{i:07x}" + "f" * 25})() for i in itertools.count(1))
+    generated = itertools.chain(itertools.repeat(colliding, 50), fresh)
+    monkeypatch.setattr("deephunch.utils.uid.uuid.uuid4", lambda: next(generated))
+    other = scene.add_entity(
+        gs.morphs.Box(
+            size=(0.1, 0.1, 0.1),
+        )
+    )
+    assert other.uid.short() != box.uid.short()
+    assert scene.get_entity(uid=other.uid.short()) is other
 
 
 @pytest.mark.required

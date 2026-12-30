@@ -43,7 +43,7 @@ class Entity(BuildableMixin, RBC):
         # A hybrid entity holds no solver of its own and creates its parts through the scene, which lists every entity
         entities = solver.sim.entities if solver is not None else scene.entities
         uid = gs.UID()
-        while any(entity.uid.match(uid, short_only=True) for entity in entities):
+        while any(entity.uid.match(uid.short(), short_only=True) for entity in entities):
             uid = gs.UID()
         self._uid = uid
         self._idx = idx
