@@ -10,6 +10,12 @@ Harvard University, Stanford University, Peking University, BUPT , OpeAI and mor
 
 if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com 
 
+# Brain By OpenAI 
+
+# localside LLM
+
+Run powerful LLM models locally and privately    https://github.com/open-embodied/llmstor
+
 # Open Embodied  Hardware
 
 
