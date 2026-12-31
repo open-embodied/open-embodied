@@ -19,7 +19,7 @@ Run powerful LLM models locally and privately    https://github.com/open-embodie
 # Open Embodied  Hardware
 
 
-Biuld your own hand Hardware  [Biuld your own hand Hardware](https://github.com/open-embodied/deephand)
+Biuld your own hand Hardware  [Build your own hand Hardware](https://github.com/open-embodied/deephand)
 
 Build your own ARM  [Build your own ARM](https://github.com/open-embodied/deeparm)
 
