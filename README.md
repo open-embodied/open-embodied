@@ -6,7 +6,7 @@ BOOK   The Open Landscape of Embodied AI     [The Open Landscape of Embodied AI 
 
 embodied by
 
-Harvard University, Stanford University, Peking University, BUPT and more  by DeepOpen
+Harvard University, Stanford University, Peking University, BUPT , OpeAI and more ……    ‌implement‌ed  by DeepOpen
 
 if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com 
 
