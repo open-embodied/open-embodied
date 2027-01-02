@@ -10,6 +10,13 @@ Harvard University, Stanford University, Peking University, BUPT , OpeAI and mor
 
 if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com 
 
+# Members
+
+Member list: []()
+
+luoguibo From PKU
+shuangsong  From DeepOpen
+Sebastian Molano at Hochschule Anhalt, Germany
 
 # local side LLM
 
