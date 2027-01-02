@@ -14,9 +14,9 @@ if anyone want join this group ,   please email  yuanzhongqiao@deepopen.com
 
 Member list: []()
 
-luoguibo From PKU
-shuangsong  From DeepOpen
-Sebastian Molano at Hochschule Anhalt, Germany
+luoguibo From PKU; 
+shuangsong  From DeepOpen; 
+Sebastian Molano at Hochschule Anhalt, Germany; 
 
 # local side LLM
 
